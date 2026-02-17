@@ -1,0 +1,26 @@
+{
+  "springCloudPrototypeApp": {
+    "task": {
+      "home": {
+        "title": "Tasks",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Task",
+        "createOrEditLabel": "צור או ערוך Task",
+        "notFound": "לא נמצאו Tasks"
+      },
+      "created": "Task חדש נוצר עם מזהה {{ param }}",
+      "updated": "Task עודכן עם מזהה {{ param }}",
+      "deleted": "Task נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Task {{ id }}?"
+      },
+      "detail": {
+        "title": "Task"
+      },
+      "id": "ID",
+      "title": "Title",
+      "description": "Description",
+      "jobs": "Jobs"
+    }
+  }
+}

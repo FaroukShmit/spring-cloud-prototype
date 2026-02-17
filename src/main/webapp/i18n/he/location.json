@@ -1,0 +1,29 @@
+{
+  "springCloudPrototypeApp": {
+    "location": {
+      "home": {
+        "title": "Locations",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Location",
+        "createOrEditLabel": "צור או ערוך Location",
+        "notFound": "לא נמצאו Locations"
+      },
+      "created": "Location חדש נוצר עם מזהה {{ param }}",
+      "updated": "Location עודכן עם מזהה {{ param }}",
+      "deleted": "Location נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Location {{ id }}?"
+      },
+      "detail": {
+        "title": "Location"
+      },
+      "id": "ID",
+      "streetAddress": "Street Address",
+      "postalCode": "Postal Code",
+      "city": "City",
+      "stateProvince": "State Province",
+      "country": "Country",
+      "department": "Department"
+    }
+  }
+}

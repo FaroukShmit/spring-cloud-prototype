@@ -1,0 +1,25 @@
+{
+  "springCloudPrototypeApp": {
+    "region": {
+      "home": {
+        "title": "Regions",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Region",
+        "createOrEditLabel": "צור או ערוך Region",
+        "notFound": "לא נמצאו Regions"
+      },
+      "created": "Region חדש נוצר עם מזהה {{ param }}",
+      "updated": "Region עודכן עם מזהה {{ param }}",
+      "deleted": "Region נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Region {{ id }}?"
+      },
+      "detail": {
+        "title": "Region"
+      },
+      "id": "ID",
+      "regionName": "Region Name",
+      "country": "Country"
+    }
+  }
+}

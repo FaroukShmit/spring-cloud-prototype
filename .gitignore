@@ -18,6 +18,11 @@
 # Angular CLI and build artefacts
 /.angular-cli.json
 /.ng/
+/.jhipster/
+/.idea/
+/.devcontainer/
+/.husky/
+/.mvn/
 
 # TypeScript cache
 *.tsbuildinfo

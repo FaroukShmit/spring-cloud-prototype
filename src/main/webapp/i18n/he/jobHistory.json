@@ -1,0 +1,29 @@
+{
+  "springCloudPrototypeApp": {
+    "jobHistory": {
+      "home": {
+        "title": "Job Histories",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Job History",
+        "createOrEditLabel": "צור או ערוך Job History",
+        "notFound": "לא נמצאו Job Histories"
+      },
+      "created": "Job History חדש נוצר עם מזהה {{ param }}",
+      "updated": "Job History עודכן עם מזהה {{ param }}",
+      "deleted": "Job History נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Job History {{ id }}?"
+      },
+      "detail": {
+        "title": "Job History"
+      },
+      "id": "ID",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "language": "Language",
+      "job": "Job",
+      "department": "Department",
+      "employee": "Employee"
+    }
+  }
+}

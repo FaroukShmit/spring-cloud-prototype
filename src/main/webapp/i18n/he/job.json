@@ -1,0 +1,29 @@
+{
+  "springCloudPrototypeApp": {
+    "job": {
+      "home": {
+        "title": "Jobs",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Job",
+        "createOrEditLabel": "צור או ערוך Job",
+        "notFound": "לא נמצאו Jobs"
+      },
+      "created": "Job חדש נוצר עם מזהה {{ param }}",
+      "updated": "Job עודכן עם מזהה {{ param }}",
+      "deleted": "Job נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Job {{ id }}?"
+      },
+      "detail": {
+        "title": "Job"
+      },
+      "id": "ID",
+      "jobTitle": "Job Title",
+      "minSalary": "Min Salary",
+      "maxSalary": "Max Salary",
+      "tasks": "Tasks",
+      "employee": "Employee",
+      "jobHistory": "Job History"
+    }
+  }
+}

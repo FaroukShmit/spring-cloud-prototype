@@ -1,0 +1,37 @@
+{
+  "springCloudPrototypeApp": {
+    "employee": {
+      "home": {
+        "title": "Employees",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Employee",
+        "createOrEditLabel": "צור או ערוך Employee",
+        "notFound": "לא נמצאו Employees"
+      },
+      "created": "Employee חדש נוצר עם מזהה {{ param }}",
+      "updated": "Employee עודכן עם מזהה {{ param }}",
+      "deleted": "Employee נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Employee {{ id }}?"
+      },
+      "detail": {
+        "title": "Employee"
+      },
+      "id": "ID",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phoneNumber": "Phone Number",
+      "hireDate": "Hire Date",
+      "salary": "Salary",
+      "commissionPct": "Commission Pct",
+      "job": "Job",
+      "manager": "Manager",
+      "department": "Department",
+      "jobHistory": "Job History",
+      "help": {
+        "firstName": "The firstname attribute."
+      }
+    }
+  }
+}

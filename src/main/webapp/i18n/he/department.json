@@ -1,0 +1,27 @@
+{
+  "springCloudPrototypeApp": {
+    "department": {
+      "home": {
+        "title": "Departments",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Department",
+        "createOrEditLabel": "צור או ערוך Department",
+        "notFound": "לא נמצאו Departments"
+      },
+      "created": "Department חדש נוצר עם מזהה {{ param }}",
+      "updated": "Department עודכן עם מזהה {{ param }}",
+      "deleted": "Department נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Department {{ id }}?"
+      },
+      "detail": {
+        "title": "Department"
+      },
+      "id": "ID",
+      "departmentName": "Department Name",
+      "location": "Location",
+      "employee": "Employee",
+      "jobHistory": "Job History"
+    }
+  }
+}

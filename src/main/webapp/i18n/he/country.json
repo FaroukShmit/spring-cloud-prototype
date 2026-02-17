@@ -1,0 +1,26 @@
+{
+  "springCloudPrototypeApp": {
+    "country": {
+      "home": {
+        "title": "Countries",
+        "refreshListLabel": "רענן רשימה",
+        "createLabel": "צור חדש Country",
+        "createOrEditLabel": "צור או ערוך Country",
+        "notFound": "לא נמצאו Countries"
+      },
+      "created": "Country חדש נוצר עם מזהה {{ param }}",
+      "updated": "Country עודכן עם מזהה {{ param }}",
+      "deleted": "Country נמחק עם מזהה {{ param }}",
+      "delete": {
+        "question": "האם אתה בטוח שברצונך למחוק את Country {{ id }}?"
+      },
+      "detail": {
+        "title": "Country"
+      },
+      "id": "ID",
+      "countryName": "Country Name",
+      "region": "Region",
+      "location": "Location"
+    }
+  }
+}
